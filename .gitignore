@@ -29,3 +29,5 @@ terraform/terraform.tfstate*
 
 /api
 .yarn*
+
+notes.txt

@@ -15,6 +15,11 @@ const useCalendar = () => {
       }).then(() => {
         return gapi.client.request({
           path: `https://www.googleapis.com/calendar/v3/calendars/${calendarID}/events`,
+          params: {
+            singleEvents: true,
+            orderBy: 'startTime',
+            maxResults: 2500,
+          },
         })
       }).then(resp => {
         setPastDates([]);
