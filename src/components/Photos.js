@@ -9,19 +9,25 @@ Modal.setAppElement('#root');
 const Photos = ({ setErr }) => {
   const [photoFilenames, setPhotoFilenames] = React.useState([]);
   const [selected, setSelected] = React.useState(null);
+  const [loading, setLoading] = React.useState(false);
   React.useEffect(() => {
+    setLoading(true);
     listPublicPhotos()
       .then((res) => {
         setPhotoFilenames (res);
       })
       .catch((err) => {
         setErr(err);
+      })
+      .finally(() => {
+        setLoading(false);
       });
   }, [setErr]);
   const bucketUrl = 'https://chadedwardspublicimages.s3.amazonaws.com';
 
   return (
     <div className="publicPhotosPage">
+      { loading && (<div>Loading Photos...</div>)}
       {photoFilenames.map((filename, index) => (
         <img
           key={index}
