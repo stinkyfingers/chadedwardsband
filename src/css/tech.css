@@ -16,6 +16,7 @@
 }
 
 .stagePlotImage {
+    width: 60em;
     max-width: 100%;
     border: 1px solid var(--divider);
 }
@@ -23,4 +24,96 @@
 img.stagePlotImage:hover {
     cursor:pointer;
     opacity: .6;
+}
+
+.epkSection {
+    margin-top: 2em;
+}
+
+.epkGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1em;
+    margin-top: 1em;
+}
+
+.epkItem {
+    border: 1px solid var(--divider);
+    padding: .5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.epkThumb {
+    max-width: 100%;
+    max-height: 140px;
+    cursor: pointer;
+}
+
+.epkThumb:hover {
+    opacity: .6;
+}
+
+.inputListSection {
+    margin-top: 2em;
+}
+
+.printBtn {
+    margin: .5em 0 1em;
+    padding: .4em 1em;
+    background-color: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.printBtn:hover {
+    background-color: var(--gold);
+    color: var(--night);
+}
+
+.inputList {
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 700px;
+}
+
+.inputList th,
+.inputList td {
+    border: 1px solid var(--divider);
+    padding: .3em .5em;
+    font-size: .9em;
+}
+
+.inputList th {
+    width: 2em;
+    color: var(--gold);
+}
+
+.inputList td {
+    text-align: left;
+}
+
+@media print {
+    .Header,
+    .stagePlotFull,
+    .epkSection,
+    .printBtn {
+        display: none;
+    }
+
+    .Tech {
+        background-color: #fff;
+        color: #000;
+        min-height: 0;
+    }
+
+    .inputList th,
+    .inputList td {
+        border-color: #000;
+        color: #000;
+    }
 }

@@ -1,7 +1,7 @@
 import React from 'react';
 import HamburgerMenu from 'react-hamburger-menu';
 import { Link, useLocation } from 'react-router-dom';
-import logo from '../images/logo.png';
+import logo from '../images/chad-edwards-band_logo_color-light.png';
 
 import '../css/header.css';
 
@@ -20,6 +20,7 @@ const Header = ({ err, setErr }) => {
       <Link className={`link${path === '/tech' && ' selected'}`} to="/tech" onClick={handleClick}>Tech</Link>
       <Link className={`link${path === '/libs' && ' selected'}`} to="/libs" onClick={handleClick}>Chadlibs</Link>
       <Link className={`link${path === '/gpt' && ' selected'}`} to="/gpt" onClick={handleClick}>ChadGPT</Link>
+      <a className="link" href="https://www.etsy.com/shop/ChadEdwardsBand" target="_blank" rel="noopener noreferrer" onClick={handleClick}>Merch</a>
     </>
   );
   const handleError = React.useCallback((error) => {

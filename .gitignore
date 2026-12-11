@@ -31,3 +31,5 @@ terraform/terraform.tfstate*
 .yarn*
 
 notes.txt
+
+plans/
