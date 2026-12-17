@@ -7,7 +7,7 @@ const Requests = () => {
   useEffect(() => {
     const getRequests = async () => {
       const resp = await listRequests();
-      setRequests(resp);
+      setRequests(resp.sort((a, b) => a.time < b.time ? 1 : -1));
     };
     getRequests();
   }, []);
