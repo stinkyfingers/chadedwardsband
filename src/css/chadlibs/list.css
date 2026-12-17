@@ -8,12 +8,9 @@ div.List {
 
 table.libs {
     overflow-x: auto;
-    max-width: fit-context;
-    display: block;
-    max-width: -moz-fit-content;
-    /* white-space: nowrap; */
     margin: auto;
     border-collapse: collapse;
+    width: 80%;
 }
 
 table.libs>thead>tr>th {
