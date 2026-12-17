@@ -46,7 +46,7 @@ const Request = ({
       setNextGig(nextGig);
       return;
     }
-    setActive(true);
+    setActive(active);
     setNextGig(nextGig);
   }, [dates, searchParams]);
   React.useEffect(() => {
