@@ -1,4 +1,5 @@
 import React from 'react';
+import Markdown from 'react-markdown';
 import { chatGptCompletion } from '../../Api';
 import '../../css/chadgpt/chadgpt.css';
 
@@ -30,9 +31,7 @@ const ChadGPT = ({ setErr }) => {
 					box below and Chad will respond with all his Coors Light-swillin', camo hat wearin', Dodge Ram-drivin' wisdom.</p>
 				<p>NOTE: Chad sleeps a lot, so this feature can be buggy. Don't hesitate to retry.</p>
 			</div>
-			<div className='response'>
-				<div className='message' key={`message`}>{response}</div>
-			</div>
+			{ response && <div className='response'><Markdown>{response}</Markdown></div>}
 			{ loading && <div className='loading'>Thinking...</div> }
 			<textarea
 				className='prompt'
