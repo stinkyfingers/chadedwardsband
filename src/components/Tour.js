@@ -8,7 +8,12 @@ const oblique = ['canceled', 'cancelled', 'postponed'];
 const updated = ['updated', 'changed'];
 
 const renderTable = (dates, calendarType) => {
-    if (!dates.length) return null;
+    if (!dates.length) {
+        if (calendarType === 'upcoming') {
+            return 'Coming soon!'
+        }
+        return null;
+    }
     // styleEventSummary returns different style strings if the summary contains keywords. 
     const styleEventSummary = (summary, calendarType) => {
         if (oblique.some((val) => (summary.toLowerCase().includes(val)))) {
@@ -62,8 +67,10 @@ export const UpcomingDates = ({ dates }) => (
 );
 
 const Tour = ({ pastDates, upcomingDates, err }) => {
-    const [showMap, setShowMap] = React.useState(true);
-    if (!upcomingDates || !upcomingDates.length) return;
+    const [showMap, setShowMap] = React.useState(false);
+    React.useEffect(() => {
+        setShowMap(!!upcomingDates?.length);
+    }, [upcomingDates]);
     return <div className={'Tour'}>
       { err && <Error err={err} /> }
       { showMap ? (
