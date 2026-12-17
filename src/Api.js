@@ -1,7 +1,7 @@
-const liveEndpoint = "https://server.john-shenk.com/chadedwardsapi";
+const liveEndpoint = "https://api.chadedwardsband.com";
 // const localEndpoint = "https://server.john-shenk.com/chadedwardsapi";
 const localEndpoint = "http://localhost:8087";
-const liveBadlibsEndpoint = "https://server.john-shenk.com/badlibs"; 
+const liveBadlibsEndpoint = "https://api.badlibs.john-shenk.com";
 const localBadlibsEndpoint = 'http://localhost:8088';
 // const localBadlibsEndpoint = "https://server.john-shenk.com/badlibs";
 
