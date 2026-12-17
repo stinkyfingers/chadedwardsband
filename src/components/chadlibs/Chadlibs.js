@@ -9,6 +9,7 @@ import {ErrorContext, UserContext} from '../../Context';
 import { checkAuth } from '../../Api';
 
 const Error = ({ err }) => {
+  if (!err) return null;
   return <div className='error'>{err}</div>;
 };
 
