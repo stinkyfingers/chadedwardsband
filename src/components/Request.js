@@ -46,7 +46,7 @@ const Request = ({
       setNextGig(nextGig);
       return;
     }
-    setActive(active);
+    setActive(true);
     setNextGig(nextGig);
   }, [dates, searchParams]);
   React.useEffect(() => {
@@ -123,9 +123,11 @@ const Request = ({
                 placeholder={`example: "Give my phone number to the guitarist. It's 612-555..."`}
               />
             </div>
-            <button onClick={handleClick} disabled={request.song === '' || request.name === '' || status !== '' || loading}>Submit</button>
-            { loading && <div className='status'>Processing...</div> }
-            { status && <div className='status'>{status}</div> }
+            <div>
+              <button onClick={handleClick} disabled={request.song === '' || request.name === '' || status !== '' || loading}>Submit</button>
+              { loading && <div className='status'>Processing...</div> }
+              { status && <div className='status'>{status}</div> }
+            </div>
           </div>
         </div>
       }

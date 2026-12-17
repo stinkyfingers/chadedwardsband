@@ -38,6 +38,8 @@
     max-width: 40em;
     margin: auto;
     text-align: center;
+    display: flex;
+    flex-direction: column;
 }
 
 .request input {
