@@ -20,23 +20,24 @@ const About = () => {
     <a href={'https://www.instagram.com/chadedwardsband/'} target='_'><img className='fb' src={ig} alt='Chad Edwards Band Instagram' /></a>
     <a href={youtubeUrl} target='_'><img className='fb' src={yt} alt='Chad Edwards Band YouTube' /></a>
     <div className="summary">
+      <section className="performance-formats">
+        <h2>Performance Formats</h2>
+        <div className="formatGrid">
+          { performanceFormats.map(({ name, description }) => (
+            <div className="formatCard" key={name}>
+              <h3>{name}</h3>
+              <p>{description}</p>
+            </div>
+          )) }
+        </div>
+      </section>
+
       <section className="band-bios">
         <header>
           <h1>The Chad Edwards Band</h1>
           <h2>Meet the Band</h2>
         </header>
 
-        <section className="performance-formats">
-          <h2>Performance Formats</h2>
-          <div className="formatGrid">
-            { performanceFormats.map(({ name, description }) => (
-              <div className="formatCard" key={name}>
-                <h3>{name}</h3>
-                <p>{description}</p>
-              </div>
-            )) }
-          </div>
-        </section>
 
         <article className="band-member">
           <h2>Chad</h2>
