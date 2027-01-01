@@ -33,6 +33,11 @@ body {
   --divider: rgba(241, 232, 212, 0.18);
   --heading-font: 'Rye', 'Copperplate', serif;
 
+  /* Desert triad accents, sampled from the 2027 EPK poster artwork */
+  --desert-purple: #5d3898;
+  --desert-teal: #027788;
+  --desert-orange: #b7650f;
+
   background-color: var(--main);
   color: var(--text);
 }

@@ -1,0 +1,37 @@
+.bookCTA {
+    text-align: center;
+    margin: 1.5em auto;
+}
+
+.bookButton {
+    display: inline-block;
+    background-color: var(--gold);
+    color: var(--night);
+    font-family: var(--heading-font);
+    letter-spacing: .03em;
+    padding: .6em 1.6em;
+    border-radius: 2px;
+    font-size: 1.1em;
+    transition: background-color .15s ease, opacity .15s ease;
+}
+
+.bookButton:hover {
+    opacity: .85;
+}
+
+.contactInfo {
+    margin-top: .8em;
+    color: var(--parchment-dim);
+}
+
+.contactInfo a {
+    color: var(--parchment-dim);
+}
+
+.contactInfo a:hover {
+    color: var(--gold);
+}
+
+.contactDivider {
+    margin: 0 .5em;
+}

@@ -13,6 +13,7 @@
 .fb {
     max-width: 8%;
     filter: drop-shadow(0 0 4px rgba(0, 0, 0, .4));
+    padding: 1em;
 }
 
 .summary {
@@ -52,15 +53,50 @@
     color: var(--parchment);
 }
 
-.band-member, .band-legacy {
+.band-member {
     text-align: left;
 }
 
-.band-member + .band-member,
-.band-legacy {
+.band-member + .band-member {
     border-top: 1px solid var(--divider);
     margin-top: 2em;
     padding-top: 2em;
+}
+
+.performance-formats {
+    text-align: center;
+    margin: 2em 0;
+}
+
+.performance-formats h2 {
+    font-family: var(--heading-font);
+    color: var(--desert-purple);
+}
+
+.formatGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1em;
+    text-align: left;
+}
+
+.formatCard {
+    border-top: 3px solid var(--desert-teal);
+    background-color: var(--night-elevated);
+    padding: .8em 1em;
+}
+
+.formatCard h3 {
+    margin: 0 0 .3em;
+    color: var(--parchment);
+    text-transform: uppercase;
+    letter-spacing: .03em;
+    font-size: 1em;
+}
+
+.formatCard p {
+    margin: 0;
+    font-size: .92em;
 }
 
 @media only screen and (max-width: 600px) {

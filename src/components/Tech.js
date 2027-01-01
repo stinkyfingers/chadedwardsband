@@ -1,5 +1,6 @@
 import React from 'react';
 import fullBandStagePlot from '../images/stage_plot.jpeg';
+import epkPdf from '../documents/chad-edwards-band-2027-epk.pdf';
 import '../css/tech.css';
 
 const epkContext = require.context('../images/epk', false, /\.(png|jpe?g)$/);
@@ -31,6 +32,11 @@ const Tech = () => {
 
   return (
     <div className="Tech">
+      <div className="productionSection">
+        <h6>Production</h6>
+        <p>Venue or band-supplied production, including sound and lighting options tailored to your event.</p>
+        <p>Signage for all size stages, including fun imagery and videos that add distinct personality to the live experience.</p>
+      </div>
       <div className="stagePlotFull">
         <h6>Full Band Stage Plot</h6>
         <img className='stagePlotImage' src={fullBandStagePlot} alt="stage_plot_full_band" onClick={() => handleOpen(fullBandStagePlot)}/>
@@ -52,6 +58,11 @@ const Tech = () => {
             )) }
           </tbody>
         </table>
+      </div>
+      <div className="pressKitSection">
+        <h6>Press Kit</h6>
+        <p>Download our full 2027 Electronic Press Kit, including bios, photos and booking info.</p>
+        <button className="printBtn" onClick={() => handleDownload(epkPdf, 'chad-edwards-band-2027-epk.pdf')}>Download EPK (PDF)</button>
       </div>
       <div className="epkSection">
         <h6>Logos, Images, &amp; Posters</h6>

@@ -1,8 +1,8 @@
 import React from 'react';
-import epk from '../videos/epk2.mov';
 import '../css/video.css';
 
 const youtubeVideos = [
+  { id: 'znTXnsJBkJ8', title: '2027 Promo Reel' },
   { id: '-8ByeyPtqnY', title: 'Fireman/Chattahoochie' },
   { id: '81snkLhrQn4', title: 'Cover Me Up' },
   { id: 'wNyy2h6PwY0', title: 'Fast Car' },
@@ -26,17 +26,6 @@ const Video = () => {
             />
           </li>
         ))}
-        <li>
-          <h5>EPK</h5>
-          <video
-            className='video-player'
-            controls
-            type='video/mp4'
-          >
-            <source src={epk} type='video/webm' />
-            Your browser does not support the video tag.
-          </video>
-        </li>
       </ul>
     </div>
   );

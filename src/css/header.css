@@ -60,6 +60,18 @@
     color: var(--gold);
 }
 
+.bookLink {
+    background-color: var(--gold);
+    color: var(--night)!important;
+    padding: .3em .8em;
+    border-radius: 2px;
+}
+
+.bookLink:hover {
+    opacity: .85;
+    color: var(--night)!important;
+}
+
 a {
     text-decoration: none;
     color: var(--white);

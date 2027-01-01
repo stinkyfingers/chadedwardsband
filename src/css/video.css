@@ -17,6 +17,12 @@ ul.video-list > li {
     margin-bottom: 2.5em;
 }
 
+ul.video-list > li:first-child {
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    padding: 1em;
+}
+
 .video h5 {
     font-family: var(--heading-font);
     color: var(--gold);
