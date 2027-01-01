@@ -26,6 +26,26 @@ img.stagePlotImage:hover {
     opacity: .6;
 }
 
+.productionSection {
+    max-width: 40em;
+    margin: 0 auto 2em;
+}
+
+.productionSection p {
+    color: var(--parchment-dim);
+    line-height: 1.5;
+}
+
+.pressKitSection {
+    margin-top: 2em;
+}
+
+.pressKitSection p {
+    color: var(--parchment-dim);
+    max-width: 40em;
+    margin: .5em auto 1em;
+}
+
 .epkSection {
     margin-top: 2em;
 }
@@ -99,7 +119,9 @@ img.stagePlotImage:hover {
 
 @media print {
     .Header,
+    .productionSection,
     .stagePlotFull,
+    .pressKitSection,
     .epkSection,
     .printBtn {
         display: none;
